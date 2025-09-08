@@ -21,6 +21,9 @@ I used the **raw counts data** provided by the authors to reproduce differential
 ## 🛠️ Tools & Packages  
 - **R / RStudio**  
 - [DESeq2](https://bioconductor.org/packages/release/bioc/html/DESeq2.html) – differential expression  
-- `ggplot2` – visualisation  
+- `ggplot2` – visualisation
+
+---
+Project Is best viewed via the .md file in the repository. 
 
 
