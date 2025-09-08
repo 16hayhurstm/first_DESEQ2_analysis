@@ -1,8 +1,8 @@
 ---
 title: "RNA-Seq differential expression using DESeq2 "
 output:
-  html_document:
-    df_print: paged
+  github_document: default
+  html_document: default
 ---
 ## Introduction
 This is my first attempt at using the DESeq2 package in R. I chose a paper (https://europepmc.org/article/MED/34028587#figures-and-tables) and reproduced their results from the raw counts data. This projects allowed me to develop my data wrangling, analytical and visualisation skills.
